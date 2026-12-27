@@ -44,7 +44,8 @@ tmdb:
   image-base-url: https://image.tmdb.org/t/p/w500
 graphql:
   # Instrumentation configuration
-  # 15, not 10: the standard introspection query is depth 13, so anything lower
-  # breaks GraphiQL docs/autocomplete and codegen tooling.
+  # 15, not 10: the introspection query GraphiQL sends (graphql-js, with its default
+  # nine ofType levels) is depth 15, and graphql-java's own is depth 13, so anything
+  # lower breaks GraphiQL docs/autocomplete and codegen tooling.
   max-query-depth: 15
   slow-resolver-threshold-ms: 100
