@@ -1,6 +1,6 @@
 # graphQLMovieDB-agents
 
-The backend application for the [GraphQL for AI Agents (Beyond MCP) course](https://graphqlguy.com/docs/tutorial-ai-agents/overview). It provides the data our requests ask for: the agent we build during the course, in [`graphQLBeyondMCP`](https://github.com/graphqlguy/graphQLBeyondMCP), queries this service's GraphQL API over HTTP. (The course is publishing soon; the link goes live with it.)
+The backend application for the [GraphQL for AI Agents (Beyond MCP) course](https://graphqlguy.com/docs/tutorial-ai-agents/overview). It provides the data our requests ask for: the agent we build during the course, in [`graphQLBeyondMCP`](https://github.com/graphqlguy/graphQLBeyondMCP), queries this service's GraphQL API over HTTP.
 
 You do not write any code here. Clone this repository, start it, and leave it running in its own terminal while you work through the course in the other one.
 
