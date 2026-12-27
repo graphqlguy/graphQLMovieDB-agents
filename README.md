@@ -14,7 +14,7 @@ The visible difference is the watch list. The MCP course gives each user one fla
 
 ## Running
 
-The course expects the service on port 8081, because `graphQLBeyondMCP` runs on the default 8080:
+The course expects the service on port 8081, the endpoint `graphQLBeyondMCP` is configured for (`agents.endpoint`):
 
 ```bash
 git clone https://github.com/graphqlguy/graphQLMovieDB-agents.git
